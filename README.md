@@ -1,6 +1,6 @@
-# SociaFlux — AI Creator Matchmaking MVP
+# SociaFlux â€” AI Creator Matchmaking Platform
 
-SociaFlux is an AI-powered creator-brand matchmaking MVP for onboarding brands, building product personas, analyzing creators, launching campaigns, and comparing creator fit.
+SociaFlux is an AI-powered creator-brand matchmaking platform for onboarding brands, building product personas, analyzing creators, launching campaigns, and comparing creator fit.
 
 ## Highlights
 
